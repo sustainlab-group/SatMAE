@@ -9,7 +9,6 @@ from functools import partial
 
 import torch
 import torch.nn as nn
-from torchvision.utils import save_image
 
 from timm.models.vision_transformer import PatchEmbed, Block
 
